@@ -1,0 +1,23 @@
+.user-comment-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.comment-thumb {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.comment-body {
+  flex: 1 1 auto;
+}
+
+.thumb-link, .comment-link {
+  text-decoration: none;
+  color: inherit;
+}

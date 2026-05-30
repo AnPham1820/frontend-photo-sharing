@@ -1,0 +1,34 @@
+/* Badges for user list */
+.user-link {
+  text-decoration: none;
+  color: inherit;
+  flex: 1 1 auto;
+}
+
+.badge-container {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  min-width: 28px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  color: white;
+  font-weight: 600;
+  text-align: center;
+}
+
+.badge-green {
+  background: #4caf50;
+}
+
+.badge-red {
+  background: #f44336;
+}
+
+.badge-link {
+  text-decoration: none;
+}
